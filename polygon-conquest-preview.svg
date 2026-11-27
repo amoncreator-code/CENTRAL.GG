@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#110b22"/><stop offset="1" stop-color="#28164b"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20133a"/><stop offset="1" stop-color="#100d1d"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<rect x="26" y="24" width="908" height="492" rx="22" fill="url(#panel)" stroke="#6840a0" stroke-width="3"/>
+<rect x="48" y="48" width="650" height="442" rx="14" fill="#0c1020" stroke="#39285b" stroke-width="2"/>
+<g stroke="#0b1020" stroke-width="7" stroke-linejoin="round">
+ <path d="M96 111 178 72 246 110 230 184 142 197 91 158Z" fill="#7446d6"/>
+ <path d="M178 72 271 70 322 126 246 110Z" fill="#a34be8"/>
+ <path d="M246 110 322 126 348 203 280 233 230 184Z" fill="#276cce"/>
+ <path d="M91 158 142 197 131 282 67 261 54 194Z" fill="#3c9bd3"/>
+ <path d="M142 197 230 184 280 233 249 311 154 294 131 282Z" fill="#9b4ed9"/>
+ <path d="M280 233 348 203 411 251 375 327 292 334 249 311Z" fill="#2769bc"/>
+ <path d="M322 126 413 102 467 159 438 229 348 203Z" fill="#3154a8"/>
+ <path d="M413 102 503 91 555 151 467 159Z" fill="#7e43d5"/>
+ <path d="M467 159 555 151 600 230 524 269 438 229Z" fill="#bd4e9b"/>
+ <path d="M438 229 524 269 501 355 414 377 375 327 411 251Z" fill="#3985c8"/>
+ <path d="M555 151 648 137 684 207 600 230Z" fill="#3b9a8d"/>
+ <path d="M600 230 684 207 677 297 603 321 524 269Z" fill="#9a4cb8"/>
+ <path d="M524 269 603 321 574 407 501 355Z" fill="#2c70b9"/>
+ <path d="M414 377 501 355 574 407 529 475 435 467Z" fill="#7446d6"/>
+ <path d="M292 334 375 327 414 377 435 467 347 462 280 405Z" fill="#a44ac4"/>
+ <path d="M154 294 249 311 292 334 280 405 192 415 137 359Z" fill="#317eab"/>
+ <path d="M67 261 131 282 154 294 137 359 65 341Z" fill="#2b8c9f"/>
+</g>
+<path d="M714 48h196v442H714z" fill="#171128" stroke="#39285b" stroke-width="2"/>
+<text x="740" y="91" fill="#c9b6ff" font-family="Arial,sans-serif" font-size="20" font-weight="700">POLYGON CONQUEST</text>
+<text x="740" y="128" fill="#9b8bb8" font-family="Arial,sans-serif" font-size="15">MAPA DE TERRITÓRIOS</text>
+<rect x="740" y="160" width="144" height="42" rx="9" fill="#35215b" stroke="#9161ed"/>
+<text x="812" y="187" text-anchor="middle" fill="#f5edff" font-family="Arial,sans-serif" font-size="16" font-weight="700">PARTIDA</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#cfc3e8">
+ <circle cx="750" cy="240" r="7" fill="#a34be8"/><text x="769" y="245">Território roxo</text>
+ <circle cx="750" cy="276" r="7" fill="#276cce"/><text x="769" y="281">Território azul</text>
+ <circle cx="750" cy="312" r="7" fill="#3b9a8d"/><text x="769" y="317">Território verde</text>
+</g>
+<text x="480" y="505" text-anchor="middle" fill="#e7dcff" opacity=".85" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">PRÉVIA ILUSTRATIVA • MAPA ESTRATÉGICO</text>
+</svg>

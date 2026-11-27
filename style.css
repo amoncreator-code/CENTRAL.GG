@@ -17,3 +17,22 @@
 .cover-spacewaves{background:linear-gradient(135deg,#07152f,#164f9a 55%,#55c6ff);}
 .device-info{margin:-10px 0 18px;color:#8f8298;font-size:10px;text-align:right;letter-spacing:.4px}.device-badge{display:inline-block;margin:0 0 8px;padding:3px 6px;border:1px solid rgba(168,85,247,.3);font-size:8px;letter-spacing:.7px;color:#bdaec8}.device-badge.mobile-ok{color:#d9b7ff;border-color:rgba(168,85,247,.45)}.device-badge.pc-only{color:#8e8395;border-color:rgba(255,255,255,.12)}
 @media(max-width:760px){.device-info{text-align:left;margin:-8px 0 18px;line-height:1.5}.game-card[data-mobile="no"]{opacity:.86}.game-card[data-mobile="no"] .device-badge{opacity:.85}}
+
+
+/* Capas com screenshots de gameplay para os 20 jogos famosos */
+.game-cover.gameplay-cover{background:#100b18;isolation:isolate;}
+.game-cover .gameplay-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;transition:transform .35s ease; background:#100b18;}
+.game-card:hover .game-cover .gameplay-image{transform:scale(1.055);}
+.game-cover.gameplay-cover:before{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.02) 30%,rgba(0,0,0,.64) 100%);}
+.game-cover.gameplay-cover .cover-badge{z-index:3;}
+
+
+/* V18: capas visuais para os jogos que já estavam no catálogo */
+.game-cover.gameplay-cover{background:#100b18;isolation:isolate;}
+.game-cover .gameplay-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;transition:transform .35s ease;background:#100b18;}
+.game-card:hover .game-cover .gameplay-image{transform:scale(1.055);}
+.game-cover.gameplay-cover:before{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.02) 30%,rgba(0,0,0,.56) 100%);}
+.game-cover.gameplay-cover .cover-badge{z-index:3;}
+
+/* Fallback visual quando um servidor externo não entrega a capa */
+.game-cover .gameplay-image.image-fallback{object-fit:cover;transform:none!important;filter:saturate(.92);}
